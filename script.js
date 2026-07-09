@@ -140,7 +140,7 @@ async function carregarDados() {
     try {
 
         const resposta = await fetch(
-            `https://thelucasb.github.io/painel-salas-dados/dados.json?v=${Date.now()}`
+            `https://senai-ampere.github.io/painel-salas-dados/dados.json?v=${Date.now()}`
         );
 
         const dados = await resposta.json();
