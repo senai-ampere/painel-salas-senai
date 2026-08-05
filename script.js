@@ -175,7 +175,8 @@ async function carregarDados() {
             "LAB. INFORMÁTICA",
             "LAB. AUTOMAÇÃO",
             "LAB. ELÉTRICA",
-            "LAB. MECÂNICA"
+            "LAB. MECÂNICA",
+            "LAB. VESTUÁRIO"
         ];
 
         turmasHoje.sort((a, b) => {
